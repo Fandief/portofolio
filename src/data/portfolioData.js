@@ -173,7 +173,7 @@ export const projects = [
     },
     stack: ['Flutter', 'Dart', 'Supabase', 'PostgreSQL'],
     preview: 'learning',
-    image: '/images/job-tracker.jpeg',
+    image: '/images/job-tracker.',
     link: 'https://github.com/Fandief/JobTracker.APK',
   },
 ]
