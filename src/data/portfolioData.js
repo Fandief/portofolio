@@ -159,15 +159,22 @@ export const projects = [
   },
   {
     id: 'project-three',
-    title: { id: 'Learning Hub', en: 'Learning Hub' },
-    category: { id: 'Platform belajar', en: 'Learning platform' },
-    description: {
-      id: 'Eksplorasi desain platform belajar digital dengan progres yang terasa jelas.',
-      en: 'A digital learning platform concept with clear, motivating progress.',
+    title: {
+      id: 'Mobile Job Tracker',
+      en: 'Mobile Job Tracker',
     },
-    stack: ['Product design', 'Web'],
+    category: {
+      id: 'Aplikasi Mobile',
+      en: 'Mobile App',
+    },
+    description: {
+      id: 'Aplikasi mobile untuk mencatat progres lamaran kerja, jadwal interview, riwayat pengalaman kerja, serta penyimpanan CV (PDF/tautan) yang terintegrasi dengan Supabase (PostgreSQL & Storage).',
+      en: 'A mobile app for tracking job applications, interview schedules, work experience history, and CV storage (PDF/links), integrated with Supabase (PostgreSQL & Storage).',
+    },
+    stack: ['Flutter', 'Dart', 'Supabase', 'PostgreSQL'],
     preview: 'learning',
-    link: '',
+    image: '/images/job-tracker.jpeg',
+    link: 'https://github.com/Fandief/JobTracker.APK',
   },
 ]
 
