@@ -193,7 +193,7 @@ export const projects = [
     stack: ['FastAPI', 'Python', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
     preview: 'learning',
     image: '/smart-it-helpdesk.png',
-    link: 'https://smart-it-helpdesk-fandief.vercel.app',
+    link: 'https://smart-it-helpdesk-frontend.vercel.app',
   },
 ]
 
