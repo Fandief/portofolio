@@ -176,6 +176,25 @@ export const projects = [
     image: '/job-tracker.png',
     link: 'https://github.com/Fandief/JobTracker.APK',
   },
+  {
+    id: 'project-four',
+    title: {
+      id: 'Smart IT Helpdesk',
+      en: 'Smart IT Helpdesk',
+    },
+    category: {
+      id: 'Full-Stack Web App',
+      en: 'Full-Stack Web App',
+    },
+    description: {
+      id: 'Sistem manajemen tiket IT berbasis web dengan kontrol akses peran (RBAC), mesin SLA otomatis berdasarkan dampak & urgensi, manajemen jabatan user, serta pencatatan audit log yang terintegrasi dengan Supabase PostgreSQL.',
+      en: 'A web-based IT ticketing system featuring Role-Based Access Control (RBAC), an automated SLA engine based on impact and urgency, user role management, and audit logs integrated with Supabase PostgreSQL.',
+    },
+    stack: ['FastAPI', 'Python', 'Supabase', 'PostgreSQL', 'Tailwind CSS'],
+    preview: 'learning',
+    image: '/smart-it-helpdesk.png',
+    link: 'https://smart-it-helpdesk-fandief.vercel.app',
+  },
 ]
 
 export const certificates = [
